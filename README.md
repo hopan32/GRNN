@@ -1,0 +1,4 @@
+# GRNN 2.0 — deployment revision
+Open index.html in Chrome. Internet is required for maps and APIs.
+For hosting, upload the extracted files (including .github) to a GitHub repository with main branch. In Settings > Pages choose GitHub Actions. Run Monitor and publish GRNN from Actions. The workflow checks seven sources and publishes the site and report daily. No live deployment has been performed.
+Testing: Chromium set_content with external requests blocked: page initialized, atlas action selector, Queens selector and design contribution selector worked without uncaught JavaScript errors. Local file navigation was blocked by the test environment. Live API checks failed because DNS was unavailable in the test environment; this does not establish provider outages. Historical statistics remain unverified. Maps and live feeds require further testing. Monitoring measures connectivity only, not accuracy or capacity.
