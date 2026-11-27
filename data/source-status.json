@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-11-27T19:37:51.347682+00:00",
+  "sources": [
+    {
+      "id": "4kc9-zrs2",
+      "status": "Sample received",
+      "title": "Emergency Food Supply Gap"
+    },
+    {
+      "id": "mpqk-skis",
+      "status": "Sample received",
+      "title": "Community Food Connection (Quarterly Report)"
+    },
+    {
+      "id": "3pjg-ncn9",
+      "status": "Sample received",
+      "title": "DHS Homeless Shelter Census"
+    },
+    {
+      "id": "veav-vj3r",
+      "status": "Sample received",
+      "title": "Individual Census by Borough, Community District, and Facility Type"
+    },
+    {
+      "id": "39g5-gbp3",
+      "status": "Sample received",
+      "title": "Expense Budget Funding - All Source"
+    },
+    {
+      "id": "j57s-8rie",
+      "status": "Sample received",
+      "title": "NYES"
+    },
+    {
+      "id": "i2i8-9vjc",
+      "status": "Unavailable",
+      "title": null,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+  ]
+}
