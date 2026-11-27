@@ -1,0 +1,582 @@
+{
+  "retrieved_at": "2026-11-27T20:15:33.991799+00:00",
+  "sources": [
+    {
+      "sector": "food_gap",
+      "id": "4kc9-zrs2",
+      "source": "https://data.cityofnewyork.us/d/4kc9-zrs2",
+      "status": "sample",
+      "title": "Emergency Food Supply Gap",
+      "description": "The Supply Gap Map is a robust metric that tracks neighborhood-by-neighborhood levels of unmet food need, alongside the various supplies of food going into each neighborhood. Data is analyzed by Neighborhood Tabulation Area (NTA).\nhttps://www.nyc.gov/site/foodpolicy/reports-and-data/supply-gap.page",
+      "columns": [
+        {
+          "field": "year",
+          "label": "Year",
+          "type": "number"
+        },
+        {
+          "field": "nta",
+          "label": "Neighborhood Tabulation Area NTA)",
+          "type": "text"
+        },
+        {
+          "field": "nta_name",
+          "label": "Neighborhood Tabulation Area (NTA) Name",
+          "type": "text"
+        },
+        {
+          "field": "supply_gap_lbs",
+          "label": "Supply Gap (lbs.)",
+          "type": "number"
+        },
+        {
+          "field": "food_insecure_percentage",
+          "label": "Food Insecure Percentage",
+          "type": "number"
+        },
+        {
+          "field": "unemployment_rate",
+          "label": "Unemployment Rate",
+          "type": "number"
+        },
+        {
+          "field": "vulnerable_population",
+          "label": "Vulnerable Population Score",
+          "type": "number"
+        },
+        {
+          "field": "weighted_score",
+          "label": "Weighted Score",
+          "type": "number"
+        },
+        {
+          "field": "rank",
+          "label": "Rank",
+          "type": "number"
+        }
+      ],
+      "records": [
+        {
+          "year": "2025",
+          "nta": "BX0401",
+          "nta_name": "Concourse-Concourse Village",
+          "supply_gap_lbs": "-102142.62426294",
+          "food_insecure_percentage": "0.262888860837351",
+          "unemployment_rate": "0.105381561135316",
+          "vulnerable_population": "0.565126930906478",
+          "weighted_score": "5.13309591627623",
+          "rank": "161"
+        },
+        {
+          "year": "2025",
+          "nta": "BX0303",
+          "nta_name": "Crotona Park East",
+          "supply_gap_lbs": "-333492.64867191",
+          "food_insecure_percentage": "0.272400413234306",
+          "unemployment_rate": "0.130889716341075",
+          "vulnerable_population": "0.552228532094304",
+          "weighted_score": "5.6287942357816",
+          "rank": "141"
+        },
+        {
+          "year": "2025",
+          "nta": "MN1102",
+          "nta_name": "East Harlem (North)",
+          "supply_gap_lbs": "527499.52610583",
+          "food_insecure_percentage": "0.266786682455466",
+          "unemployment_rate": "0.105574146897611",
+          "vulnerable_population": "0.472751314422441",
+          "weighted_score": "5.90883983576242",
+          "rank": "121"
+        },
+        {
+          "year": "2025",
+          "nta": "BX0602",
+          "nta_name": "Tremont",
+          "supply_gap_lbs": "-113652.81465869",
+          "food_insecure_percentage": "0.289584866240738",
+          "unemployment_rate": "0.121410982376521",
+          "vulnerable_population": "0.531750176645879",
+          "weighted_score": "5.71196328534263",
+          "rank": "134"
+        },
+        {
+          "year": "2025",
+          "nta": "BK1204",
+          "nta_name": "Mapleton-Midwood (West)",
+          "supply_gap_lbs": "451455.520860002",
+          "food_insecure_percentage": "0.168730309836163",
+          "unemployment_rate": "0.0564740609204852",
+          "vulnerable_population": "0.609795479009688",
+          "weighted_score": "5.73160812270385",
+          "rank": "132"
+        },
+        {
+          "year": "2025",
+          "nta": "BK0503",
+          "nta_name": "East New York-New Lots",
+          "supply_gap_lbs": "-506273.12917545",
+          "food_insecure_percentage": "0.204577823158855",
+          "unemployment_rate": "0.116611332797995",
+          "vulnerable_population": "0.505565035290468",
+          "weighted_score": "5.11041174893704",
+          "rank": "162"
+        },
+        {
+          "year": "2025",
+          "nta": "BX0101",
+          "nta_name": "Mott Haven-Port Morris",
+          "supply_gap_lbs": "611663.47133657",
+          "food_insecure_percentage": "0.326518799414868",
+          "unemployment_rate": "0.144292411722578",
+          "vulnerable_population": "0.526090102172263",
+          "weighted_score": "6.32951890258863",
+          "rank": "74"
+        },
+        {
+          "year": "2025",
+          "nta": "BX1202",
+          "nta_name": "Eastchester-Edenwald-Baychester",
+          "supply_gap_lbs": "-113911.46111921",
+          "food_insecure_percentage": "0.16958910249721",
+          "unemployment_rate": "0.098348492315043",
+          "vulnerable_population": "0.552486499708356",
+          "weighted_score": "5.54066298082916",
+          "rank": "146"
+        },
+        {
+          "year": "2025",
+          "nta": "SI0302",
+          "nta_name": "Great Kills-Eltingville",
+          "supply_gap_lbs": "1091230.79111141",
+          "food_insecure_percentage": "0.104192097593969",
+          "unemployment_rate": "0.0533104199009259",
+          "vulnerable_population": "0.450600986590704",
+          "weighted_score": "6.51795102190116",
+          "rank": "62"
+        },
+        {
+          "year": "2025",
+          "nta": "MN0801",
+          "nta_name": "Upper East Side-Lenox Hill-Roosevelt Island",
+          "supply_gap_lbs": "1488620.7768",
+          "food_insecure_percentage": "0.132194654431929",
+          "unemployment_rate": "0.0409582401264027",
+          "vulnerable_population": "0.529484463276836",
+          "weighted_score": "6.73965047747035",
+          "rank": "49"
+        }
+      ]
+    },
+    {
+      "sector": "food_program",
+      "id": "mpqk-skis",
+      "source": "https://data.cityofnewyork.us/d/mpqk-skis",
+      "status": "sample",
+      "title": "Community Food Connection (Quarterly Report)",
+      "description": "Data contains the number of \u2018individuals served\u2019 at food pantries and the number of \u2018meals served\u2019 at soup kitchens.  Both counts reflect the duplicated persons served by CFC-funded programs.",
+      "columns": [
+        {
+          "field": "facility",
+          "label": "Facility",
+          "type": "text"
+        },
+        {
+          "field": "report_start_date",
+          "label": "Report Start Date",
+          "type": "calendar_date"
+        },
+        {
+          "field": "report_end_date",
+          "label": "Report End Date",
+          "type": "calendar_date"
+        },
+        {
+          "field": "number",
+          "label": "Number",
+          "type": "text"
+        }
+      ],
+      "records": [
+        {
+          "facility": "Food Pantries (Individuals Served)",
+          "report_start_date": "2025-10-01T00:00:00.000",
+          "report_end_date": "2025-12-31T00:00:00.000",
+          "number": "8,739,992"
+        },
+        {
+          "facility": "Soup Kitchens ( meals served)",
+          "report_start_date": "2025-10-01T00:00:00.000",
+          "report_end_date": "2025-12-31T00:00:00.000",
+          "number": "944,031"
+        },
+        {
+          "facility": "Food Pantries (Individuals Served)",
+          "report_start_date": "2025-07-01T00:00:00.000",
+          "report_end_date": "2025-09-30T00:00:00.000",
+          "number": "7,545,051"
+        },
+        {
+          "facility": "Soup Kitchens ( meals served)",
+          "report_start_date": "2025-07-01T00:00:00.000",
+          "report_end_date": "2025-09-30T00:00:00.000",
+          "number": "901,679"
+        },
+        {
+          "facility": "Food Pantries (Individuals Served)",
+          "report_start_date": "2025-04-01T00:00:00.000",
+          "report_end_date": "2025-06-30T00:00:00.000",
+          "number": "8,419,490"
+        },
+        {
+          "facility": "Soup Kitchens ( meals served)",
+          "report_start_date": "2025-04-01T00:00:00.000",
+          "report_end_date": "2025-06-30T00:00:00.000",
+          "number": "974,994"
+        },
+        {
+          "facility": "Food Pantries (Individuals Served)",
+          "report_start_date": "2025-01-01T00:00:00.000",
+          "report_end_date": "2025-03-31T00:00:00.000",
+          "number": "8,320,639"
+        },
+        {
+          "facility": "Soup Kitchens ( meals served)",
+          "report_start_date": "2025-01-01T00:00:00.000",
+          "report_end_date": "2025-03-31T00:00:00.000",
+          "number": "920,014"
+        },
+        {
+          "facility": "Food Pantries (Individuals Served)",
+          "report_start_date": "2024-10-01T00:00:00.000",
+          "report_end_date": "2024-12-31T00:00:00.000",
+          "number": "8,558,629"
+        },
+        {
+          "facility": "Soup Kitchens ( meals served)",
+          "report_start_date": "2024-10-01T00:00:00.000",
+          "report_end_date": "2024-12-31T00:00:00.000",
+          "number": "921,657"
+        }
+      ]
+    },
+    {
+      "sector": "housing",
+      "id": "3pjg-ncn9",
+      "source": "https://data.cityofnewyork.us/d/3pjg-ncn9",
+      "status": "sample",
+      "title": "DHS Homeless Shelter Census",
+      "description": "This dataset includes the daily number of families and individuals residing in the Department of Homeless Services (DHS) shelter system and the daily number of families applying to the DHS shelter system.",
+      "columns": [
+        {
+          "field": "date_of_census",
+          "label": "Date of Census",
+          "type": "calendar_date"
+        },
+        {
+          "field": "total_individuals_in_shelter",
+          "label": "Total Individuals in Shelter",
+          "type": "number"
+        },
+        {
+          "field": "total_single_adults_in_shelter",
+          "label": "Total Single Adults in Shelter",
+          "type": "number"
+        },
+        {
+          "field": "families_with_children_in_shelter",
+          "label": "Families with Children in Shelter",
+          "type": "number"
+        },
+        {
+          "field": "adult_families_in_shelter",
+          "label": "Adult Families in Shelter",
+          "type": "number"
+        }
+      ],
+      "records": [
+        {
+          "date_of_census": "2026-11-26T00:00:00.000",
+          "total_individuals_in_shelter": "83049",
+          "total_single_adults_in_shelter": "27396",
+          "families_with_children_in_shelter": "16084",
+          "adult_families_in_shelter": "2329"
+        },
+        {
+          "date_of_census": "2026-11-25T00:00:00.000",
+          "total_individuals_in_shelter": "82995",
+          "total_single_adults_in_shelter": "27440",
+          "families_with_children_in_shelter": "16061",
+          "adult_families_in_shelter": "2317"
+        },
+        {
+          "date_of_census": "2026-11-24T00:00:00.000",
+          "total_individuals_in_shelter": "83209",
+          "total_single_adults_in_shelter": "27540",
+          "families_with_children_in_shelter": "16092",
+          "adult_families_in_shelter": "2333"
+        },
+        {
+          "date_of_census": "2026-11-23T00:00:00.000",
+          "total_individuals_in_shelter": "83426",
+          "total_single_adults_in_shelter": "27600",
+          "families_with_children_in_shelter": "16138",
+          "adult_families_in_shelter": "2340"
+        },
+        {
+          "date_of_census": "2026-11-22T00:00:00.000",
+          "total_individuals_in_shelter": "83299",
+          "total_single_adults_in_shelter": "27446",
+          "families_with_children_in_shelter": "16147",
+          "adult_families_in_shelter": "2341"
+        },
+        {
+          "date_of_census": "2026-11-21T00:00:00.000",
+          "total_individuals_in_shelter": "83312",
+          "total_single_adults_in_shelter": "27443",
+          "families_with_children_in_shelter": "16152",
+          "adult_families_in_shelter": "2345"
+        },
+        {
+          "date_of_census": "2026-11-20T00:00:00.000",
+          "total_individuals_in_shelter": "83369",
+          "total_single_adults_in_shelter": "27568",
+          "families_with_children_in_shelter": "16133",
+          "adult_families_in_shelter": "2340"
+        },
+        {
+          "date_of_census": "2026-11-19T00:00:00.000",
+          "total_individuals_in_shelter": "83363",
+          "total_single_adults_in_shelter": "27547",
+          "families_with_children_in_shelter": "16129",
+          "adult_families_in_shelter": "2347"
+        },
+        {
+          "date_of_census": "2026-11-18T00:00:00.000",
+          "total_individuals_in_shelter": "83395",
+          "total_single_adults_in_shelter": "27519",
+          "families_with_children_in_shelter": "16140",
+          "adult_families_in_shelter": "2355"
+        },
+        {
+          "date_of_census": "2026-11-17T00:00:00.000",
+          "total_individuals_in_shelter": "83508",
+          "total_single_adults_in_shelter": "27588",
+          "families_with_children_in_shelter": "16145",
+          "adult_families_in_shelter": "2354"
+        }
+      ]
+    },
+    {
+      "sector": "housing_district",
+      "id": "veav-vj3r",
+      "source": "https://data.cityofnewyork.us/d/veav-vj3r",
+      "status": "sample",
+      "title": "Individual Census by Borough, Community District, and Facility Type",
+      "description": "Presents the number of individuals for each shelter facility type by borough and community district",
+      "columns": [
+        {
+          "field": "report_date",
+          "label": "Report Date",
+          "type": "calendar_date"
+        },
+        {
+          "field": "borough",
+          "label": "Borough",
+          "type": "text"
+        },
+        {
+          "field": "community_districts",
+          "label": "Community Districts",
+          "type": "number"
+        },
+        {
+          "field": "census_type",
+          "label": "Census Type",
+          "type": "text"
+        },
+        {
+          "field": "adult_family_comm_hotel",
+          "label": "Adult Family Commercial Hotel",
+          "type": "number"
+        },
+        {
+          "field": "adult_family_shelter",
+          "label": "Adult Family Shelter",
+          "type": "number"
+        },
+        {
+          "field": "adult_shelter",
+          "label": "Adult Shelter",
+          "type": "number"
+        },
+        {
+          "field": "adult_shelter_comm_hotel",
+          "label": "Adult Shelter Commercial Hotel",
+          "type": "number"
+        },
+        {
+          "field": "family_cluster",
+          "label": "Family Cluster",
+          "type": "number"
+        },
+        {
+          "field": "family_with_children_comm",
+          "label": "Family with Children Commercial Hotel",
+          "type": "number"
+        },
+        {
+          "field": "family_with_chidren_shelter",
+          "label": "Family with Children Shelter",
+          "type": "number"
+        }
+      ],
+      "records": [
+        {
+          "report_date": "2026-10-31T00:00:00.000",
+          "borough": "Bronx",
+          "community_districts": "1",
+          "census_type": "Individuals",
+          "adult_shelter": "637",
+          "adult_shelter_comm_hotel": "155",
+          "family_with_children_comm": "229",
+          "family_with_chidren_shelter": "1457"
+        },
+        {
+          "report_date": "2026-10-31T00:00:00.000",
+          "borough": "Bronx",
+          "community_districts": "10",
+          "census_type": "Individuals",
+          "family_with_chidren_shelter": "552"
+        },
+        {
+          "report_date": "2026-10-31T00:00:00.000",
+          "borough": "Bronx",
+          "community_districts": "11",
+          "census_type": "Individuals",
+          "adult_shelter": "378"
+        },
+        {
+          "report_date": "2026-10-31T00:00:00.000",
+          "borough": "Bronx",
+          "community_districts": "12",
+          "census_type": "Individuals",
+          "adult_shelter": "584",
+          "adult_shelter_comm_hotel": "71",
+          "family_with_chidren_shelter": "1337"
+        },
+        {
+          "report_date": "2026-10-31T00:00:00.000",
+          "borough": "Bronx",
+          "community_districts": "2",
+          "census_type": "Individuals",
+          "adult_family_shelter": "114",
+          "family_with_chidren_shelter": "844"
+        },
+        {
+          "report_date": "2026-10-31T00:00:00.000",
+          "borough": "Bronx",
+          "community_districts": "3",
+          "census_type": "Individuals",
+          "adult_shelter": "750",
+          "adult_shelter_comm_hotel": "116",
+          "family_with_chidren_shelter": "1074"
+        },
+        {
+          "report_date": "2026-10-31T00:00:00.000",
+          "borough": "Bronx",
+          "community_districts": "4",
+          "census_type": "Individuals",
+          "adult_shelter": "437",
+          "adult_shelter_comm_hotel": "111",
+          "family_with_children_comm": "82",
+          "family_with_chidren_shelter": "1986"
+        },
+        {
+          "report_date": "2026-10-31T00:00:00.000",
+          "borough": "Bronx",
+          "community_districts": "5",
+          "census_type": "Individuals",
+          "adult_family_shelter": "198",
+          "adult_shelter": "674",
+          "family_with_children_comm": "154",
+          "family_with_chidren_shelter": "1270"
+        },
+        {
+          "report_date": "2026-10-31T00:00:00.000",
+          "borough": "Bronx",
+          "community_districts": "6",
+          "census_type": "Individuals",
+          "adult_shelter": "150",
+          "adult_shelter_comm_hotel": "88",
+          "family_with_children_comm": "720",
+          "family_with_chidren_shelter": "1879"
+        },
+        {
+          "report_date": "2026-10-31T00:00:00.000",
+          "borough": "Bronx",
+          "community_districts": "7",
+          "census_type": "Individuals",
+          "adult_shelter": "609",
+          "adult_shelter_comm_hotel": "170",
+          "family_with_children_comm": "90",
+          "family_with_chidren_shelter": "1073"
+        }
+      ]
+    },
+    {
+      "sector": "budget",
+      "id": "39g5-bgp3",
+      "source": "https://data.cityofnewyork.us/d/39g5-bgp3",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "sector": "health_candidate",
+      "id": "i2i8-9vjc",
+      "source": "https://data.cityofnewyork.us/d/i2i8-9vjc",
+      "status": "sample",
+      "title": "NYC School Locations",
+      "description": "Since 1998, the New York City Police Department (NYPD) has been tasked with the collection and maintenance of crime data for incidents that occur in New York City public schools. The NYPD has provided this data for the 2010-2011 school year to the New York City Department of Education (DOE), covering the period from July 1, 2010-June 30, 2011. The DOE has compiled this data by schools and locations for the information of our parents and students, our teachers and staff, and the general public. \r\nIn some instances, several Department of Education learning communities co-exist within a single building. In other instances, a single school has locations in several different buildings. In either of these instances, the data presented here is aggregated by building location rather than by school, since safety is always a building-wide issue. We use \u201cconsolidated locations\u201d throughout the presentation of the data to indicate the numbers of incidents in buildings that include more than one learning community.",
+      "columns": [
+        {
+          "field": "address",
+          "label": "Address",
+          "type": "text"
+        }
+      ],
+      "records": [
+        {
+          "address": "100-00 BEACH CHANNEL DRIVE"
+        },
+        {
+          "address": "1000 EAST TREMONT AVENUE"
+        },
+        {
+          "address": "1000 TELLER AVENUE"
+        },
+        {
+          "address": "1001 EAST 100 STREET"
+        },
+        {
+          "address": "1001 EAST  45 STREET"
+        },
+        {
+          "address": "1001 HERKIMER STREET"
+        },
+        {
+          "address": "1001 JENNINGS STREET"
+        },
+        {
+          "address": "1007 EVERGREEN AVENUE"
+        },
+        {
+          "address": "100 AMSTERDAM AVENUE"
+        },
+        {
+          "address": "100 ATTORNEY STREET"
+        }
+      ]
+    }
+  ]
+}
