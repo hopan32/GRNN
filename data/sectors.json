@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-27T20:15:33.991799+00:00",
+  "retrieved_at": "2026-11-27T20:17:45.661558+00:00",
   "sources": [
     {
       "sector": "food_gap",
@@ -8,6 +8,8 @@
       "status": "sample",
       "title": "Emergency Food Supply Gap",
       "description": "The Supply Gap Map is a robust metric that tracks neighborhood-by-neighborhood levels of unmet food need, alongside the various supplies of food going into each neighborhood. Data is analyzed by Neighborhood Tabulation Area (NTA).\nhttps://www.nyc.gov/site/foodpolicy/reports-and-data/supply-gap.page",
+      "provider": "Mayor's Office of Food Policy (MOFP)",
+      "rows_updated_at": 1767377981,
       "columns": [
         {
           "field": "year",
@@ -175,6 +177,8 @@
       "status": "sample",
       "title": "Community Food Connection (Quarterly Report)",
       "description": "Data contains the number of \u2018individuals served\u2019 at food pantries and the number of \u2018meals served\u2019 at soup kitchens.  Both counts reflect the duplicated persons served by CFC-funded programs.",
+      "provider": "Department of Social Services (DSS)",
+      "rows_updated_at": 1795024089,
       "columns": [
         {
           "field": "facility",
@@ -267,6 +271,8 @@
       "status": "sample",
       "title": "DHS Homeless Shelter Census",
       "description": "This dataset includes the daily number of families and individuals residing in the Department of Homeless Services (DHS) shelter system and the daily number of families applying to the DHS shelter system.",
+      "provider": "Department of Homeless Services (DHS)",
+      "rows_updated_at": 1795809783,
       "columns": [
         {
           "field": "date_of_census",
@@ -374,6 +380,8 @@
       "status": "sample",
       "title": "Individual Census by Borough, Community District, and Facility Type",
       "description": "Presents the number of individuals for each shelter facility type by borough and community district",
+      "provider": "Department of Homeless Services (DHS)",
+      "rows_updated_at": 1793817482,
       "columns": [
         {
           "field": "report_date",
@@ -526,57 +534,1171 @@
     },
     {
       "sector": "budget",
-      "id": "39g5-bgp3",
-      "source": "https://data.cityofnewyork.us/d/39g5-bgp3",
-      "status": "error",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "sector": "health_candidate",
-      "id": "i2i8-9vjc",
-      "source": "https://data.cityofnewyork.us/d/i2i8-9vjc",
+      "id": "39g5-gbp3",
+      "source": "https://data.cityofnewyork.us/d/39g5-gbp3",
       "status": "sample",
-      "title": "NYC School Locations",
-      "description": "Since 1998, the New York City Police Department (NYPD) has been tasked with the collection and maintenance of crime data for incidents that occur in New York City public schools. The NYPD has provided this data for the 2010-2011 school year to the New York City Department of Education (DOE), covering the period from July 1, 2010-June 30, 2011. The DOE has compiled this data by schools and locations for the information of our parents and students, our teachers and staff, and the general public. \r\nIn some instances, several Department of Education learning communities co-exist within a single building. In other instances, a single school has locations in several different buildings. In either of these instances, the data presented here is aggregated by building location rather than by school, since safety is always a building-wide issue. We use \u201cconsolidated locations\u201d throughout the presentation of the data to indicate the numbers of incidents in buildings that include more than one learning community.",
+      "title": "Expense Budget Funding - All Source",
+      "description": "This dataset contains expense agency data by unit of appropriation for the Adopted, Financial Plan and Modified conditions by funding source. The numbers within can be summarized to be consistent with data from either the Supporting Schedule, Departmental Estimate or the Expense, Revenue, Contact Budget.  This dataset is updated three times per year after publication of the Preliminary, Executive and Adopted Budget, usually in January, April and June respectively.",
+      "provider": "Mayor\u2019s Office of Management & Budget (OMB)",
+      "rows_updated_at": 1783519044,
       "columns": [
         {
-          "field": "address",
-          "label": "Address",
+          "field": "publication_date",
+          "label": "Publication Date",
           "type": "text"
+        },
+        {
+          "field": "fiscal_year",
+          "label": "Fiscal Year",
+          "type": "number"
+        },
+        {
+          "field": "agency_number",
+          "label": "Agency Number",
+          "type": "text"
+        },
+        {
+          "field": "agency_name",
+          "label": "Agency Name",
+          "type": "text"
+        },
+        {
+          "field": "unit_appropriation_number",
+          "label": "Unit Appropriation Number",
+          "type": "text"
+        },
+        {
+          "field": "unit_appropriation_name",
+          "label": "Unit Appropriation Name",
+          "type": "text"
+        },
+        {
+          "field": "personal_service_other_than_personal_service_indicator",
+          "label": "Personal Service/Other Than Personal Service Indicator",
+          "type": "text"
+        },
+        {
+          "field": "total_financial_plan_amount",
+          "label": "Total Financial Plan Amount",
+          "type": "number"
+        },
+        {
+          "field": "total_adopted_budget_amount",
+          "label": "Total Adopted Budget Amount",
+          "type": "number"
+        },
+        {
+          "field": "total_current_budget_amount",
+          "label": "Total Current Budget Amount",
+          "type": "number"
+        },
+        {
+          "field": "federal_funds_financial_plan_amount",
+          "label": "Federal Funds Financial Plan Amount",
+          "type": "number"
+        },
+        {
+          "field": "federal_funds_adopted_budget_amount",
+          "label": "Federal Funds Adopted Budget Amount",
+          "type": "number"
+        },
+        {
+          "field": "federal_funds_current_budget_amount",
+          "label": "Federal Funds Current Budget Amount",
+          "type": "number"
+        },
+        {
+          "field": "state_funds_financial_plan_amount",
+          "label": "State  Funds Financial Plan Amount",
+          "type": "number"
+        },
+        {
+          "field": "state_funds_adopted_budget_amount",
+          "label": "State Funds Adopted Budget Amount",
+          "type": "number"
+        },
+        {
+          "field": "state_funds_current_budget_amount",
+          "label": "State Funds Current Budget Amount ",
+          "type": "number"
+        },
+        {
+          "field": "inter_fund_agreement_funds_financial_plan_amount",
+          "label": "Inter-Fund Agreement Funds Financial Plan Amount",
+          "type": "number"
+        },
+        {
+          "field": "inter_fund_agreement_funds_adopted_budget_amount",
+          "label": "Inter-Fund Agreement Funds Adopted Budget Amount",
+          "type": "number"
+        },
+        {
+          "field": "inter_fund_agreement_funds_current_budget_amount",
+          "label": "Inter-Fund Agreement Funds Current Budget Amount ",
+          "type": "number"
+        },
+        {
+          "field": "intra_city_sales_funds_financial_plan_amount",
+          "label": "Intra-City Sales Funds Financial Plan Amount",
+          "type": "number"
+        },
+        {
+          "field": "intra_city_sales_funds_adopted_budget_amount",
+          "label": "Intra-City Sales Funds Adopted Budget Amount",
+          "type": "number"
+        },
+        {
+          "field": "intra_city_sales_funds_current_budget_amount",
+          "label": "Intra-City Sales Funds Current Budget Amount ",
+          "type": "number"
+        },
+        {
+          "field": "other_categorical_funds_financial_plan_amount",
+          "label": "Other Categorical Funds Financial Plan Amount",
+          "type": "number"
+        },
+        {
+          "field": "other_categorical_funds_adopted_budget_amount",
+          "label": "Other Categorical Funds Adopted Budget Amount",
+          "type": "number"
+        },
+        {
+          "field": "other_categorical_funds_current_budget_amount",
+          "label": "Other Categorical Funds Current Budget Amount ",
+          "type": "number"
+        },
+        {
+          "field": "community_development_funds_financial_plan_amount",
+          "label": "Community Development Funds Financial Plan Amount ",
+          "type": "number"
+        },
+        {
+          "field": "community_development_funds_adopted_budget_amount",
+          "label": "Community Development Funds Adopted Budget Amount ",
+          "type": "number"
+        },
+        {
+          "field": "community_development_funds_current_budget_amount",
+          "label": "Community Development Funds Current Budget Amount ",
+          "type": "number"
+        },
+        {
+          "field": "city_funds_financial_plan_amount",
+          "label": "City Funds Financial Plan Amount",
+          "type": "number"
+        },
+        {
+          "field": "city_funds_adopted_budget_amount",
+          "label": "City Funds Adopted Budget Amount",
+          "type": "number"
+        },
+        {
+          "field": "city_funds_current_budget_amount",
+          "label": "City Funds Current Budget Amount",
+          "type": "number"
         }
       ],
       "records": [
         {
-          "address": "100-00 BEACH CHANNEL DRIVE"
+          "publication_date": "20260217",
+          "fiscal_year": "2027",
+          "agency_number": "030",
+          "agency_name": "DEPARTMENT OF CITY PLANNING",
+          "unit_appropriation_number": "001",
+          "unit_appropriation_name": "PERSONAL SERVICES",
+          "personal_service_other_than_personal_service_indicator": "P",
+          "total_financial_plan_amount": "34426885",
+          "total_adopted_budget_amount": "33349991",
+          "total_current_budget_amount": "33953706",
+          "federal_funds_financial_plan_amount": "1011530",
+          "federal_funds_adopted_budget_amount": "1011530",
+          "federal_funds_current_budget_amount": "1886109",
+          "state_funds_financial_plan_amount": "146906",
+          "state_funds_adopted_budget_amount": "146906",
+          "state_funds_current_budget_amount": "146906",
+          "inter_fund_agreement_funds_financial_plan_amount": "0",
+          "inter_fund_agreement_funds_adopted_budget_amount": "0",
+          "inter_fund_agreement_funds_current_budget_amount": "0",
+          "intra_city_sales_funds_financial_plan_amount": "0",
+          "intra_city_sales_funds_adopted_budget_amount": "0",
+          "intra_city_sales_funds_current_budget_amount": "0",
+          "other_categorical_funds_financial_plan_amount": "0",
+          "other_categorical_funds_adopted_budget_amount": "0",
+          "other_categorical_funds_current_budget_amount": "0",
+          "community_development_funds_financial_plan_amount": "11447597",
+          "community_development_funds_adopted_budget_amount": "11722754",
+          "community_development_funds_current_budget_amount": "11451890",
+          "city_funds_financial_plan_amount": "21820852",
+          "city_funds_adopted_budget_amount": "20468801",
+          "city_funds_current_budget_amount": "20468801"
         },
         {
-          "address": "1000 EAST TREMONT AVENUE"
+          "publication_date": "20260217",
+          "fiscal_year": "2027",
+          "agency_number": "030",
+          "agency_name": "DEPARTMENT OF CITY PLANNING",
+          "unit_appropriation_number": "004",
+          "unit_appropriation_name": "GEOGRAPHIC SYSTEMS",
+          "personal_service_other_than_personal_service_indicator": "O",
+          "total_financial_plan_amount": "297688",
+          "total_adopted_budget_amount": "297688",
+          "total_current_budget_amount": "297688",
+          "federal_funds_financial_plan_amount": "0",
+          "federal_funds_adopted_budget_amount": "0",
+          "federal_funds_current_budget_amount": "0",
+          "state_funds_financial_plan_amount": "0",
+          "state_funds_adopted_budget_amount": "0",
+          "state_funds_current_budget_amount": "0",
+          "inter_fund_agreement_funds_financial_plan_amount": "0",
+          "inter_fund_agreement_funds_adopted_budget_amount": "0",
+          "inter_fund_agreement_funds_current_budget_amount": "0",
+          "intra_city_sales_funds_financial_plan_amount": "0",
+          "intra_city_sales_funds_adopted_budget_amount": "0",
+          "intra_city_sales_funds_current_budget_amount": "0",
+          "other_categorical_funds_financial_plan_amount": "0",
+          "other_categorical_funds_adopted_budget_amount": "0",
+          "other_categorical_funds_current_budget_amount": "0",
+          "community_development_funds_financial_plan_amount": "297688",
+          "community_development_funds_adopted_budget_amount": "297688",
+          "community_development_funds_current_budget_amount": "297688",
+          "city_funds_financial_plan_amount": "0",
+          "city_funds_adopted_budget_amount": "0",
+          "city_funds_current_budget_amount": "0"
         },
         {
-          "address": "1000 TELLER AVENUE"
+          "publication_date": "20260217",
+          "fiscal_year": "2027",
+          "agency_number": "021",
+          "agency_name": "OFFICE OF ADMINISTRATIVE TAX APPEALS",
+          "unit_appropriation_number": "002",
+          "unit_appropriation_name": "OTHER THAN PERSONAL SERVICE",
+          "personal_service_other_than_personal_service_indicator": "O",
+          "total_financial_plan_amount": "179195",
+          "total_adopted_budget_amount": "179195",
+          "total_current_budget_amount": "179195",
+          "federal_funds_financial_plan_amount": "0",
+          "federal_funds_adopted_budget_amount": "0",
+          "federal_funds_current_budget_amount": "0",
+          "state_funds_financial_plan_amount": "0",
+          "state_funds_adopted_budget_amount": "0",
+          "state_funds_current_budget_amount": "0",
+          "inter_fund_agreement_funds_financial_plan_amount": "0",
+          "inter_fund_agreement_funds_adopted_budget_amount": "0",
+          "inter_fund_agreement_funds_current_budget_amount": "0",
+          "intra_city_sales_funds_financial_plan_amount": "0",
+          "intra_city_sales_funds_adopted_budget_amount": "0",
+          "intra_city_sales_funds_current_budget_amount": "0",
+          "other_categorical_funds_financial_plan_amount": "0",
+          "other_categorical_funds_adopted_budget_amount": "0",
+          "other_categorical_funds_current_budget_amount": "0",
+          "community_development_funds_financial_plan_amount": "0",
+          "community_development_funds_adopted_budget_amount": "0",
+          "community_development_funds_current_budget_amount": "0",
+          "city_funds_financial_plan_amount": "179195",
+          "city_funds_adopted_budget_amount": "179195",
+          "city_funds_current_budget_amount": "179195"
         },
         {
-          "address": "1001 EAST 100 STREET"
+          "publication_date": "20260217",
+          "fiscal_year": "2027",
+          "agency_number": "025",
+          "agency_name": "LAW DEPARTMENT",
+          "unit_appropriation_number": "002",
+          "unit_appropriation_name": "OTHER THAN PERSONAL SERVICES",
+          "personal_service_other_than_personal_service_indicator": "O",
+          "total_financial_plan_amount": "125237201",
+          "total_adopted_budget_amount": "95987106",
+          "total_current_budget_amount": "104675699",
+          "federal_funds_financial_plan_amount": "0",
+          "federal_funds_adopted_budget_amount": "0",
+          "federal_funds_current_budget_amount": "0",
+          "state_funds_financial_plan_amount": "3000000",
+          "state_funds_adopted_budget_amount": "0",
+          "state_funds_current_budget_amount": "0",
+          "inter_fund_agreement_funds_financial_plan_amount": "0",
+          "inter_fund_agreement_funds_adopted_budget_amount": "0",
+          "inter_fund_agreement_funds_current_budget_amount": "0",
+          "intra_city_sales_funds_financial_plan_amount": "326485",
+          "intra_city_sales_funds_adopted_budget_amount": "341485",
+          "intra_city_sales_funds_current_budget_amount": "4231078",
+          "other_categorical_funds_financial_plan_amount": "0",
+          "other_categorical_funds_adopted_budget_amount": "0",
+          "other_categorical_funds_current_budget_amount": "150000",
+          "community_development_funds_financial_plan_amount": "0",
+          "community_development_funds_adopted_budget_amount": "0",
+          "community_development_funds_current_budget_amount": "0",
+          "city_funds_financial_plan_amount": "121910716",
+          "city_funds_adopted_budget_amount": "95645621",
+          "city_funds_current_budget_amount": "100294621"
         },
         {
-          "address": "1001 EAST  45 STREET"
+          "publication_date": "20260217",
+          "fiscal_year": "2027",
+          "agency_number": "030",
+          "agency_name": "DEPARTMENT OF CITY PLANNING",
+          "unit_appropriation_number": "002",
+          "unit_appropriation_name": "OTHER THAN PERSONAL SERVICES",
+          "personal_service_other_than_personal_service_indicator": "O",
+          "total_financial_plan_amount": "13918274",
+          "total_adopted_budget_amount": "20601713",
+          "total_current_budget_amount": "20467249",
+          "federal_funds_financial_plan_amount": "31321",
+          "federal_funds_adopted_budget_amount": "31321",
+          "federal_funds_current_budget_amount": "128192",
+          "state_funds_financial_plan_amount": "0",
+          "state_funds_adopted_budget_amount": "0",
+          "state_funds_current_budget_amount": "0",
+          "inter_fund_agreement_funds_financial_plan_amount": "0",
+          "inter_fund_agreement_funds_adopted_budget_amount": "0",
+          "inter_fund_agreement_funds_current_budget_amount": "0",
+          "intra_city_sales_funds_financial_plan_amount": "0",
+          "intra_city_sales_funds_adopted_budget_amount": "0",
+          "intra_city_sales_funds_current_budget_amount": "1145508",
+          "other_categorical_funds_financial_plan_amount": "0",
+          "other_categorical_funds_adopted_budget_amount": "0",
+          "other_categorical_funds_current_budget_amount": "0",
+          "community_development_funds_financial_plan_amount": "661672",
+          "community_development_funds_adopted_budget_amount": "4633875",
+          "community_development_funds_current_budget_amount": "3257032",
+          "city_funds_financial_plan_amount": "13225281",
+          "city_funds_adopted_budget_amount": "15936517",
+          "city_funds_current_budget_amount": "15936517"
         },
         {
-          "address": "1001 HERKIMER STREET"
+          "publication_date": "20260217",
+          "fiscal_year": "2027",
+          "agency_number": "030",
+          "agency_name": "DEPARTMENT OF CITY PLANNING",
+          "unit_appropriation_number": "003",
+          "unit_appropriation_name": "GEOGRAPHIC SYSTEMS",
+          "personal_service_other_than_personal_service_indicator": "P",
+          "total_financial_plan_amount": "2809882",
+          "total_adopted_budget_amount": "2539555",
+          "total_current_budget_amount": "2817035",
+          "federal_funds_financial_plan_amount": "0",
+          "federal_funds_adopted_budget_amount": "0",
+          "federal_funds_current_budget_amount": "0",
+          "state_funds_financial_plan_amount": "0",
+          "state_funds_adopted_budget_amount": "0",
+          "state_funds_current_budget_amount": "0",
+          "inter_fund_agreement_funds_financial_plan_amount": "0",
+          "inter_fund_agreement_funds_adopted_budget_amount": "0",
+          "inter_fund_agreement_funds_current_budget_amount": "0",
+          "intra_city_sales_funds_financial_plan_amount": "0",
+          "intra_city_sales_funds_adopted_budget_amount": "0",
+          "intra_city_sales_funds_current_budget_amount": "0",
+          "other_categorical_funds_financial_plan_amount": "0",
+          "other_categorical_funds_adopted_budget_amount": "0",
+          "other_categorical_funds_current_budget_amount": "0",
+          "community_development_funds_financial_plan_amount": "2809882",
+          "community_development_funds_adopted_budget_amount": "2539555",
+          "community_development_funds_current_budget_amount": "2817035",
+          "city_funds_financial_plan_amount": "0",
+          "city_funds_adopted_budget_amount": "0",
+          "city_funds_current_budget_amount": "0"
         },
         {
-          "address": "1001 JENNINGS STREET"
+          "publication_date": "20260217",
+          "fiscal_year": "2027",
+          "agency_number": "017",
+          "agency_name": "DEPARTMENT OF EMERGENCY MANAGEMENT",
+          "unit_appropriation_number": "002",
+          "unit_appropriation_name": "OTHER THAN PERSONAL SERVICES",
+          "personal_service_other_than_personal_service_indicator": "O",
+          "total_financial_plan_amount": "30043758",
+          "total_adopted_budget_amount": "50963467",
+          "total_current_budget_amount": "54203399",
+          "federal_funds_financial_plan_amount": "761306",
+          "federal_funds_adopted_budget_amount": "7563059",
+          "federal_funds_current_budget_amount": "12189536",
+          "state_funds_financial_plan_amount": "0",
+          "state_funds_adopted_budget_amount": "1675000",
+          "state_funds_current_budget_amount": "3250000",
+          "inter_fund_agreement_funds_financial_plan_amount": "0",
+          "inter_fund_agreement_funds_adopted_budget_amount": "0",
+          "inter_fund_agreement_funds_current_budget_amount": "0",
+          "intra_city_sales_funds_financial_plan_amount": "0",
+          "intra_city_sales_funds_adopted_budget_amount": "0",
+          "intra_city_sales_funds_current_budget_amount": "0",
+          "other_categorical_funds_financial_plan_amount": "0",
+          "other_categorical_funds_adopted_budget_amount": "0",
+          "other_categorical_funds_current_budget_amount": "108786",
+          "community_development_funds_financial_plan_amount": "3615301",
+          "community_development_funds_adopted_budget_amount": "7804575",
+          "community_development_funds_current_budget_amount": "4728744",
+          "city_funds_financial_plan_amount": "25667151",
+          "city_funds_adopted_budget_amount": "33920833",
+          "city_funds_current_budget_amount": "33926333"
         },
         {
-          "address": "1007 EVERGREEN AVENUE"
+          "publication_date": "20260217",
+          "fiscal_year": "2027",
+          "agency_number": "021",
+          "agency_name": "OFFICE OF ADMINISTRATIVE TAX APPEALS",
+          "unit_appropriation_number": "001",
+          "unit_appropriation_name": "PERSONAL SERVICES",
+          "personal_service_other_than_personal_service_indicator": "P",
+          "total_financial_plan_amount": "6361403",
+          "total_adopted_budget_amount": "5912936",
+          "total_current_budget_amount": "6351093",
+          "federal_funds_financial_plan_amount": "0",
+          "federal_funds_adopted_budget_amount": "0",
+          "federal_funds_current_budget_amount": "0",
+          "state_funds_financial_plan_amount": "0",
+          "state_funds_adopted_budget_amount": "0",
+          "state_funds_current_budget_amount": "0",
+          "inter_fund_agreement_funds_financial_plan_amount": "0",
+          "inter_fund_agreement_funds_adopted_budget_amount": "0",
+          "inter_fund_agreement_funds_current_budget_amount": "0",
+          "intra_city_sales_funds_financial_plan_amount": "0",
+          "intra_city_sales_funds_adopted_budget_amount": "0",
+          "intra_city_sales_funds_current_budget_amount": "0",
+          "other_categorical_funds_financial_plan_amount": "0",
+          "other_categorical_funds_adopted_budget_amount": "0",
+          "other_categorical_funds_current_budget_amount": "0",
+          "community_development_funds_financial_plan_amount": "0",
+          "community_development_funds_adopted_budget_amount": "0",
+          "community_development_funds_current_budget_amount": "0",
+          "city_funds_financial_plan_amount": "6361403",
+          "city_funds_adopted_budget_amount": "5912936",
+          "city_funds_current_budget_amount": "6351093"
         },
         {
-          "address": "100 AMSTERDAM AVENUE"
+          "publication_date": "20260217",
+          "fiscal_year": "2027",
+          "agency_number": "025",
+          "agency_name": "LAW DEPARTMENT",
+          "unit_appropriation_number": "001",
+          "unit_appropriation_name": "PERSONAL SERVICES",
+          "personal_service_other_than_personal_service_indicator": "P",
+          "total_financial_plan_amount": "219859883",
+          "total_adopted_budget_amount": "180827191",
+          "total_current_budget_amount": "176228191",
+          "federal_funds_financial_plan_amount": "0",
+          "federal_funds_adopted_budget_amount": "0",
+          "federal_funds_current_budget_amount": "0",
+          "state_funds_financial_plan_amount": "18000000",
+          "state_funds_adopted_budget_amount": "0",
+          "state_funds_current_budget_amount": "0",
+          "inter_fund_agreement_funds_financial_plan_amount": "4791510",
+          "inter_fund_agreement_funds_adopted_budget_amount": "4789356",
+          "inter_fund_agreement_funds_current_budget_amount": "4789356",
+          "intra_city_sales_funds_financial_plan_amount": "4114928",
+          "intra_city_sales_funds_adopted_budget_amount": "4114928",
+          "intra_city_sales_funds_current_budget_amount": "4114928",
+          "other_categorical_funds_financial_plan_amount": "417024",
+          "other_categorical_funds_adopted_budget_amount": "417024",
+          "other_categorical_funds_current_budget_amount": "467024",
+          "community_development_funds_financial_plan_amount": "0",
+          "community_development_funds_adopted_budget_amount": "0",
+          "community_development_funds_current_budget_amount": "0",
+          "city_funds_financial_plan_amount": "192536421",
+          "city_funds_adopted_budget_amount": "171505883",
+          "city_funds_current_budget_amount": "166856883"
         },
         {
-          "address": "100 ATTORNEY STREET"
+          "publication_date": "20260217",
+          "fiscal_year": "2027",
+          "agency_number": "002",
+          "agency_name": "MAYORALTY",
+          "unit_appropriation_number": "020",
+          "unit_appropriation_name": "OFFICE OF THE MAYOR-PS",
+          "personal_service_other_than_personal_service_indicator": "P",
+          "total_financial_plan_amount": "40465085",
+          "total_adopted_budget_amount": "40515979",
+          "total_current_budget_amount": "40553729",
+          "federal_funds_financial_plan_amount": "0",
+          "federal_funds_adopted_budget_amount": "0",
+          "federal_funds_current_budget_amount": "0",
+          "state_funds_financial_plan_amount": "0",
+          "state_funds_adopted_budget_amount": "0",
+          "state_funds_current_budget_amount": "9750",
+          "inter_fund_agreement_funds_financial_plan_amount": "2696075",
+          "inter_fund_agreement_funds_adopted_budget_amount": "2696075",
+          "inter_fund_agreement_funds_current_budget_amount": "2696075",
+          "intra_city_sales_funds_financial_plan_amount": "1870336",
+          "intra_city_sales_funds_adopted_budget_amount": "1870336",
+          "intra_city_sales_funds_current_budget_amount": "1870336",
+          "other_categorical_funds_financial_plan_amount": "0",
+          "other_categorical_funds_adopted_budget_amount": "81626",
+          "other_categorical_funds_current_budget_amount": "81626",
+          "community_development_funds_financial_plan_amount": "0",
+          "community_development_funds_adopted_budget_amount": "0",
+          "community_development_funds_current_budget_amount": "0",
+          "city_funds_financial_plan_amount": "35898674",
+          "city_funds_adopted_budget_amount": "35867942",
+          "city_funds_current_budget_amount": "35895942"
         }
       ]
+    },
+    {
+      "sector": "budget_actuals",
+      "id": "nrik-v7ws",
+      "source": "https://data.cityofnewyork.us/d/nrik-v7ws",
+      "status": "sample",
+      "title": "Expense Actuals By Funding Source",
+      "description": "Funding of actual spending that appears in the Mayor's Message Agency Financial tables. Dollars are in Thousands. This dataset is updated annually.",
+      "provider": "Mayor's Office of Management and Budget (OMB)",
+      "rows_updated_at": 1779200682,
+      "columns": [
+        {
+          "field": "pub_dt",
+          "label": "PUBLICATION DATE",
+          "type": "text"
+        },
+        {
+          "field": "fisc_yr",
+          "label": "FISCAL YEAR",
+          "type": "text"
+        },
+        {
+          "field": "agy_cd",
+          "label": "AGENCY CODE",
+          "type": "text"
+        },
+        {
+          "field": "agy_nm",
+          "label": "AGENCY NAME",
+          "type": "text"
+        },
+        {
+          "field": "fnding",
+          "label": "FUNDING",
+          "type": "text"
+        },
+        {
+          "field": "amt",
+          "label": "AMOUNT",
+          "type": "number"
+        }
+      ],
+      "records": [
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "C",
+          "amt": "32989"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "OC",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "S",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "F",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "CD",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "IFA",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "IC",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "037",
+          "agy_nm": "New York Public Library",
+          "fnding": "C",
+          "amt": "171044"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "037",
+          "agy_nm": "New York Public Library",
+          "fnding": "OC",
+          "amt": "198"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "037",
+          "agy_nm": "New York Public Library",
+          "fnding": "S",
+          "amt": "0"
+        }
+      ],
+      "scope_note": "Amounts in thousands of US dollars; actual spending, not allocations."
+    },
+    {
+      "sector": "health_candidate",
+      "id": "vn5v-hh5r",
+      "source": "https://health.data.ny.gov/d/vn5v-hh5r",
+      "status": "sample",
+      "title": "Health Facility General Information",
+      "description": "This dataset contains the locations of Article 28, Article 36, Article 40, and Article 7 health care facilities and programs from the Health Facilities Information System (HFIS). Article 28 facilities are hospitals, nursing homes, diagnostic treatment centers and midwifery birth centers. Article 36 facilities are certified home health care agencies, licensed home care services agencies, and long term home health care programs. Article 40 facilities are hospices. Article 7 are licensed adult care facilities. \n\nThe dataset currently only contains the locations of hospitals and hospital extension clinics. The data for the remaining facility types will be added in the future.",
+      "provider": "New York State Department of Health",
+      "rows_updated_at": 1795808099,
+      "columns": [
+        {
+          "field": "fac_id",
+          "label": "Facility ID",
+          "type": "number"
+        },
+        {
+          "field": "facility_name",
+          "label": "Facility Name",
+          "type": "text"
+        },
+        {
+          "field": "fac_desc_short",
+          "label": "Short Description",
+          "type": "text"
+        },
+        {
+          "field": "description",
+          "label": "Description",
+          "type": "text"
+        },
+        {
+          "field": "fac_opn_dat",
+          "label": "Facility Open Date",
+          "type": "calendar_date"
+        },
+        {
+          "field": "address1",
+          "label": "Facility Address 1",
+          "type": "text"
+        },
+        {
+          "field": "address2",
+          "label": "Facility Address 2",
+          "type": "text"
+        },
+        {
+          "field": "city",
+          "label": "Facility City",
+          "type": "text"
+        },
+        {
+          "field": "state",
+          "label": "Facility State",
+          "type": "text"
+        },
+        {
+          "field": "fac_zip",
+          "label": "Facility Zip Code",
+          "type": "text"
+        },
+        {
+          "field": "fac_phone",
+          "label": "Facility Phone Number",
+          "type": "text"
+        },
+        {
+          "field": "fac_fax",
+          "label": "Facility Fax Number",
+          "type": "text"
+        },
+        {
+          "field": "web_site",
+          "label": "Facility Website",
+          "type": "text"
+        },
+        {
+          "field": "cnty_cd",
+          "label": "Facility County Code",
+          "type": "number"
+        },
+        {
+          "field": "county",
+          "label": "Facility County",
+          "type": "text"
+        },
+        {
+          "field": "ro_id",
+          "label": "Regional Office ID",
+          "type": "number"
+        },
+        {
+          "field": "region_office",
+          "label": "Regional Office",
+          "type": "text"
+        },
+        {
+          "field": "main_site_name",
+          "label": "Main Site Name",
+          "type": "text"
+        },
+        {
+          "field": "main_site_facid",
+          "label": "Main Site Facility ID",
+          "type": "number"
+        },
+        {
+          "field": "opcert_num",
+          "label": "Operating Certificate Number",
+          "type": "text"
+        },
+        {
+          "field": "operator_name",
+          "label": "Operator Name",
+          "type": "text"
+        },
+        {
+          "field": "operator_address1",
+          "label": "Operator Address 1",
+          "type": "text"
+        },
+        {
+          "field": "operator_address2",
+          "label": "Operator Address 2",
+          "type": "text"
+        },
+        {
+          "field": "operator_city",
+          "label": "Operator City",
+          "type": "text"
+        },
+        {
+          "field": "operator_state",
+          "label": "Operator State",
+          "type": "text"
+        },
+        {
+          "field": "operator_zip",
+          "label": "Operator Zip Code",
+          "type": "text"
+        },
+        {
+          "field": "cooperator_name",
+          "label": "Cooperator Name",
+          "type": "text"
+        },
+        {
+          "field": "cooperator_address1",
+          "label": "Cooperator Address",
+          "type": "text"
+        },
+        {
+          "field": "cooperator_address_2",
+          "label": "Cooperator Address 2",
+          "type": "text"
+        },
+        {
+          "field": "cooperator_city",
+          "label": "Cooperator City",
+          "type": "text"
+        },
+        {
+          "field": "cooperator_state",
+          "label": "Cooperator State",
+          "type": "text"
+        },
+        {
+          "field": "cooperator_zip",
+          "label": "Cooperator Zip Code",
+          "type": "text"
+        },
+        {
+          "field": "ownership_type",
+          "label": "Ownership Type",
+          "type": "text"
+        },
+        {
+          "field": "latitude",
+          "label": "Facility Latitude",
+          "type": "number"
+        },
+        {
+          "field": "longitude",
+          "label": "Facility Longitude",
+          "type": "number"
+        },
+        {
+          "field": "facility_location",
+          "label": "Facility Location",
+          "type": "location"
+        },
+        {
+          "field": ":@computed_region_43an_4dx5",
+          "label": "New York Zip Codes",
+          "type": "number"
+        },
+        {
+          "field": ":@computed_region_9yqb_tdyd",
+          "label": "Counties",
+          "type": "number"
+        },
+        {
+          "field": ":@computed_region_assa_msit",
+          "label": "NYS Senate Districts",
+          "type": "number"
+        },
+        {
+          "field": ":@computed_region_8ire_itmf",
+          "label": "Local Waterfront Revitalization Program (LWRP) Communities",
+          "type": "number"
+        },
+        {
+          "field": ":@computed_region_5edz_4hdv",
+          "label": "School Districts 2016.shp",
+          "type": "number"
+        }
+      ],
+      "records": [
+        {
+          "fac_id": "1504",
+          "facility_name": "Foot Clinics of NY",
+          "fac_desc_short": "DTC",
+          "description": "Diagnostic and Treatment Center",
+          "fac_opn_dat": "1901-01-01T00:00:00.000",
+          "address1": "55 East 124 Street",
+          "city": "New York",
+          "state": "New York",
+          "fac_zip": "10035",
+          "fac_phone": "2124108031",
+          "cnty_cd": "7093",
+          "county": "New York",
+          "ro_id": "5",
+          "region_office": "Metropolitan Area Regional Office - New York City",
+          "opcert_num": "7002209R",
+          "operator_name": "The Foot Clinics of New York",
+          "operator_address1": "53 East 124 Street",
+          "operator_city": "New York",
+          "operator_state": "New York",
+          "operator_zip": "10035",
+          "cooperator_state": "New York",
+          "ownership_type": "Not for Profit Corporation"
+        },
+        {
+          "fac_id": "757",
+          "facility_name": "Rensselaer County Department of Health",
+          "fac_desc_short": "DTC",
+          "description": "Diagnostic and Treatment Center",
+          "fac_opn_dat": "1901-01-01T00:00:00.000",
+          "address1": "1600 7th Avenue",
+          "city": "Troy",
+          "state": "New York",
+          "fac_zip": "12180",
+          "fac_phone": "5182702640",
+          "cnty_cd": "41",
+          "county": "Rensselaer",
+          "ro_id": "4",
+          "region_office": "Capital District Regional Office",
+          "opcert_num": "4102200R",
+          "operator_name": "Rensselaer County",
+          "operator_address1": "1600 7th Avenue",
+          "operator_city": "Troy",
+          "operator_state": "New York",
+          "operator_zip": "12180",
+          "cooperator_state": "New York",
+          "ownership_type": "County",
+          "latitude": "42.728802",
+          "longitude": "-73.686127",
+          "facility_location": {
+            "latitude": "42.728802",
+            "longitude": "-73.686127"
+          },
+          ":@computed_region_43an_4dx5": "11",
+          ":@computed_region_9yqb_tdyd": "2138",
+          ":@computed_region_assa_msit": "34",
+          ":@computed_region_5edz_4hdv": "590"
+        },
+        {
+          "fac_id": "833",
+          "facility_name": "Schenectady Cty Public Health Services",
+          "fac_desc_short": "DTC",
+          "description": "Diagnostic and Treatment Center",
+          "fac_opn_dat": "1991-01-01T00:00:00.000",
+          "address1": "107 Nott Terrace-Third Floor",
+          "city": "Schenectady",
+          "state": "New York",
+          "fac_zip": "12308",
+          "fac_phone": "5183862824",
+          "cnty_cd": "46",
+          "county": "Schenectady",
+          "ro_id": "4",
+          "region_office": "Capital District Regional Office",
+          "opcert_num": "4601207R",
+          "operator_name": "Schenectady County",
+          "operator_address1": "Unknown",
+          "operator_city": "Scotia",
+          "operator_state": "New York",
+          "operator_zip": "12302",
+          "cooperator_state": "New York",
+          "ownership_type": "County",
+          "latitude": "42.813297",
+          "longitude": "-73.934082",
+          "facility_location": {
+            "latitude": "42.813297",
+            "longitude": "-73.934082"
+          },
+          ":@computed_region_43an_4dx5": "77",
+          ":@computed_region_9yqb_tdyd": "2142",
+          ":@computed_region_assa_msit": "42",
+          ":@computed_region_5edz_4hdv": "617"
+        },
+        {
+          "fac_id": "6323",
+          "facility_name": "The Center for Discovery, Inc.",
+          "fac_desc_short": "DTC",
+          "description": "Diagnostic and Treatment Center",
+          "fac_opn_dat": "2002-02-28T00:00:00.000",
+          "address1": "606 Old Route 17",
+          "city": "Monticello",
+          "state": "New York",
+          "fac_zip": "12701",
+          "fac_phone": "8457941400",
+          "cnty_cd": "52",
+          "county": "Sullivan",
+          "ro_id": "6",
+          "region_office": "Metropolitan Area Regional Office - New Rochelle",
+          "opcert_num": "5263200R",
+          "operator_name": "The Center for Discovery, Inc.",
+          "operator_address1": "102 Wawanda Avenue",
+          "operator_city": "Liberty",
+          "operator_state": "New York",
+          "operator_zip": "12754",
+          "cooperator_state": "New York",
+          "ownership_type": "Not for Profit Corporation",
+          "latitude": "41.696243",
+          "longitude": "-74.731583",
+          "facility_location": {
+            "latitude": "41.696243",
+            "longitude": "-74.731583"
+          },
+          ":@computed_region_43an_4dx5": "1024",
+          ":@computed_region_9yqb_tdyd": "2180",
+          ":@computed_region_assa_msit": "32",
+          ":@computed_region_5edz_4hdv": "283"
+        },
+        {
+          "fac_id": "12882",
+          "facility_name": "Bestcare, Inc.",
+          "fac_desc_short": "LHCSA",
+          "description": "Licensed Home Care Services Agency",
+          "fac_opn_dat": "2005-12-01T00:00:00.000",
+          "address1": "97 West Main Street",
+          "city": "Bay Shore",
+          "state": "New York",
+          "fac_zip": "11709",
+          "fac_phone": "6316662888",
+          "fac_fax": "6316662869",
+          "web_site": "www.bestcare.com",
+          "cnty_cd": "51",
+          "county": "Suffolk",
+          "ro_id": "7",
+          "region_office": "Metropolitan Area Regional Office - Long Island",
+          "opcert_num": "1400L005",
+          "operator_name": "Bestcare, Inc.",
+          "operator_address1": "3000 Hempstead Turnpike",
+          "operator_address2": "Suite 205",
+          "operator_city": "Levittown",
+          "operator_state": "New York",
+          "operator_zip": "11756-4737",
+          "cooperator_state": "New York",
+          "ownership_type": "Business Corporation",
+          "latitude": "40.72024",
+          "longitude": "-73.250013",
+          "facility_location": {
+            "latitude": "40.72024",
+            "longitude": "-73.250013"
+          },
+          ":@computed_region_43an_4dx5": "1067",
+          ":@computed_region_9yqb_tdyd": "2179",
+          ":@computed_region_assa_msit": "4",
+          ":@computed_region_5edz_4hdv": "99"
+        },
+        {
+          "fac_id": "1651",
+          "facility_name": "Mobile Health Screening Van",
+          "fac_desc_short": "HOSP-EC",
+          "description": "Hospital Extension Clinic",
+          "fac_opn_dat": "1977-03-21T00:00:00.000",
+          "address1": "75 Beekman Street",
+          "city": "Plattsburgh",
+          "state": "New York",
+          "fac_zip": "12901",
+          "fac_phone": "5185612000",
+          "cnty_cd": "9",
+          "county": "Clinton",
+          "ro_id": "4",
+          "region_office": "Capital District Regional Office",
+          "main_site_name": "The University of Vermont Health Network - Champlain Valley Physicians Hospital",
+          "main_site_facid": "135",
+          "opcert_num": "0901001H",
+          "operator_name": "Champlain Valley Physicians Hospital Medical Center Inc",
+          "operator_address1": "100 Beekman Street",
+          "operator_city": "Plattsburgh",
+          "operator_state": "New York",
+          "operator_zip": "12901",
+          "cooperator_name": "The University of Vermont Health Network, Inc.",
+          "cooperator_address1": "111 Colchester Avenue",
+          "cooperator_city": "Burlington",
+          "cooperator_state": "New York",
+          "cooperator_zip": "05401",
+          "ownership_type": "Not for Profit Corporation",
+          "latitude": "44.700279",
+          "longitude": "-73.466751",
+          "facility_location": {
+            "latitude": "44.700279",
+            "longitude": "-73.466751"
+          },
+          ":@computed_region_43an_4dx5": "202",
+          ":@computed_region_9yqb_tdyd": "2038",
+          ":@computed_region_assa_msit": "35",
+          ":@computed_region_5edz_4hdv": "909"
+        },
+        {
+          "fac_id": "9219",
+          "facility_name": "A & T Certified Home Care, LLC",
+          "fac_desc_short": "CHHA",
+          "description": "Certified Home Health Agency",
+          "fac_opn_dat": "2011-03-09T00:00:00.000",
+          "address1": "337 North Main Street",
+          "address2": "Suite 9-A",
+          "city": "New City",
+          "state": "New York",
+          "fac_zip": "10956",
+          "fac_phone": "8457088182",
+          "fac_fax": "8457088183",
+          "cnty_cd": "43",
+          "county": "Rockland",
+          "ro_id": "6",
+          "region_office": "Metropolitan Area Regional Office - New Rochelle",
+          "opcert_num": "4350600",
+          "operator_name": "A & T Certified Home Care, LLC",
+          "operator_address1": "337 North Main Street",
+          "operator_address2": "Suiute 9-A",
+          "operator_city": "New City",
+          "operator_state": "New York",
+          "operator_zip": "10956-4318",
+          "cooperator_state": "New York",
+          "ownership_type": "LLC",
+          "latitude": "41.166615",
+          "longitude": "-73.988152",
+          "facility_location": {
+            "latitude": "41.166615",
+            "longitude": "-73.988152"
+          },
+          ":@computed_region_43an_4dx5": "1546",
+          ":@computed_region_9yqb_tdyd": "628",
+          ":@computed_region_assa_msit": "27",
+          ":@computed_region_5edz_4hdv": "153"
+        },
+        {
+          "fac_id": "13096",
+          "facility_name": "Restoration Homecare Agency, Inc.",
+          "fac_desc_short": "LHCSA",
+          "description": "Licensed Home Care Services Agency",
+          "fac_opn_dat": "2012-10-25T00:00:00.000",
+          "address1": "170-10 Hillside Avenue",
+          "city": "Jamaica",
+          "state": "New York",
+          "fac_zip": "11432",
+          "fac_phone": "9178325546",
+          "fac_fax": "5167447111",
+          "cnty_cd": "7096",
+          "county": "Queens",
+          "ro_id": "5",
+          "region_office": "Metropolitan Area Regional Office - New York City",
+          "opcert_num": "1778L001",
+          "operator_name": "Restoration Homecare Agency, Inc.",
+          "operator_address1": "170-10 Hillside Avenue",
+          "operator_city": "Jamaica",
+          "operator_state": "New York",
+          "operator_zip": "11432",
+          "cooperator_state": "New York",
+          "ownership_type": "Business Corporation"
+        },
+        {
+          "fac_id": "810",
+          "facility_name": "United Helpers Canton Nursing Home",
+          "fac_desc_short": "NH",
+          "description": "Residential Health Care Facility - SNF",
+          "fac_opn_dat": "1901-01-01T00:00:00.000",
+          "address1": "205 State Street Road",
+          "city": "Canton",
+          "state": "New York",
+          "fac_zip": "13617",
+          "fac_phone": "3153864541",
+          "cnty_cd": "44",
+          "county": "Saint Lawrence",
+          "ro_id": "3",
+          "region_office": "Central New York Regional Office",
+          "opcert_num": "4420301N",
+          "operator_name": "United Helpers Canton Nursing Home, Inc.",
+          "operator_address1": "205 State Street Road",
+          "operator_city": "Canton",
+          "operator_state": "New York",
+          "operator_zip": "13617",
+          "cooperator_state": "New York",
+          "ownership_type": "Not for Profit Corporation",
+          "latitude": "44.612755",
+          "longitude": "-75.161575",
+          "facility_location": {
+            "latitude": "44.612755",
+            "longitude": "-75.161575"
+          },
+          ":@computed_region_43an_4dx5": "1478",
+          ":@computed_region_9yqb_tdyd": "2140",
+          ":@computed_region_assa_msit": "41",
+          ":@computed_region_5edz_4hdv": "826"
+        },
+        {
+          "fac_id": "15050",
+          "facility_name": "Brandywine Senior Living at Huntington Terrace",
+          "fac_desc_short": "AH",
+          "description": "Adult Home",
+          "fac_opn_dat": "2002-04-24T00:00:00.000",
+          "address1": "70 Pinelawn Rd",
+          "city": "Melville",
+          "state": "New York",
+          "fac_zip": "11747-3125",
+          "fac_phone": "6315310000",
+          "fac_fax": "6315310003",
+          "cnty_cd": "51",
+          "county": "Suffolk",
+          "ro_id": "7",
+          "region_office": "Metropolitan Area Regional Office - Long Island",
+          "opcert_num": "700-E-296",
+          "operator_name": "GWC-Huntington Terrace, Inc",
+          "operator_address1": "4500 Dorr St",
+          "operator_city": "Toledo",
+          "operator_state": "New York",
+          "operator_zip": "43615-4040",
+          "cooperator_state": "New York",
+          "ownership_type": "Not for Profit Corporation"
+        }
+      ],
+      "scope_note": "New York State facilities sample; not NYC-only, not a measure of unmet need."
     }
   ]
 }
