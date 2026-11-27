@@ -1,0 +1,21 @@
+name: Daily historical collection
+on:
+  schedule:
+    - cron: '43 12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: grnn-history
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python collect.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/history.json
+          git commit -m 'Collect historical observation'
+          git pull --rebase
+          git push
