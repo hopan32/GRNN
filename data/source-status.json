@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:08:07.269170+00:00",
+  "generated_at": "2026-11-29T13:08:35.507876+00:00",
   "sources": [
     {
       "id": "4kc9-zrs2",
@@ -8,9 +8,8 @@
     },
     {
       "id": "mpqk-skis",
-      "status": "Unavailable",
-      "title": null,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "Sample received",
+      "title": "Community Food Connection (Quarterly Report)"
     },
     {
       "id": "3pjg-ncn9",
