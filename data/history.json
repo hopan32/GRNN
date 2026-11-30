@@ -43,5 +43,10 @@
       }
     ],
     "source": "https://data.cityofnewyork.us/d/3pjg-ncn9"
+  },
+  {
+    "retrieved_at": "2026-11-30T14:06:08.180550+00:00",
+    "status": "error",
+    "error": "HTTP Error 503: Service Unavailable"
   }
 ]
