@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:30:07.732608+00:00",
+  "generated_at": "2026-12-01T14:15:15.936374+00:00",
   "sources": [
     {
       "id": "4kc9-zrs2",
@@ -28,8 +28,9 @@
     },
     {
       "id": "j57s-8rie",
-      "status": "Sample received",
-      "title": "NYES"
+      "status": "Unavailable",
+      "title": "NYES",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "id": "i2i8-9vjc",
