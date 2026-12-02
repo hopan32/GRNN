@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-01T15:30:51.069054+00:00",
+  "retrieved_at": "2026-12-02T15:27:33.303439+00:00",
   "sources": [
     {
       "sector": "food_gap",
@@ -2332,7 +2332,7 @@
       "title": "DHS Homeless Shelter Census",
       "description": "This dataset includes the daily number of families and individuals residing in the Department of Homeless Services (DHS) shelter system and the daily number of families applying to the DHS shelter system.",
       "provider": "Department of Homeless Services (DHS)",
-      "rows_updated_at": 1796069021,
+      "rows_updated_at": 1796155228,
       "columns": [
         {
           "field": "date_of_census",
@@ -2361,6 +2361,13 @@
         }
       ],
       "records": [
+        {
+          "date_of_census": "2026-11-30T00:00:00.000",
+          "total_individuals_in_shelter": "83203",
+          "total_single_adults_in_shelter": "27527",
+          "families_with_children_in_shelter": "16088",
+          "adult_families_in_shelter": "2326"
+        },
         {
           "date_of_census": "2026-11-29T00:00:00.000",
           "total_individuals_in_shelter": "82997",
@@ -2423,13 +2430,6 @@
           "total_single_adults_in_shelter": "27443",
           "families_with_children_in_shelter": "16152",
           "adult_families_in_shelter": "2345"
-        },
-        {
-          "date_of_census": "2026-11-20T00:00:00.000",
-          "total_individuals_in_shelter": "83369",
-          "total_single_adults_in_shelter": "27568",
-          "families_with_children_in_shelter": "16133",
-          "adult_families_in_shelter": "2340"
         }
       ]
     },
