@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:29:49.649894+00:00",
+  "generated_at": "2026-12-05T13:13:29.047975+00:00",
   "sources": [
     {
       "id": "4kc9-zrs2",
@@ -8,15 +8,13 @@
     },
     {
       "id": "mpqk-skis",
-      "status": "Unavailable",
-      "title": "Community Food Connection (Quarterly Report)",
-      "error": "HTTP Error 503: Service Unavailable"
+      "status": "Sample received",
+      "title": "Community Food Connection (Quarterly Report)"
     },
     {
       "id": "3pjg-ncn9",
-      "status": "Unavailable",
-      "title": "DHS Homeless Shelter Census",
-      "error": "HTTP Error 503: Service Unavailable"
+      "status": "Sample received",
+      "title": "DHS Homeless Shelter Census"
     },
     {
       "id": "veav-vj3r",
