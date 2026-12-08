@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-07T14:35:22.644380+00:00",
+  "retrieved_at": "2026-12-08T14:30:55.240273+00:00",
   "sources": [
     {
       "sector": "food_gap",
@@ -96,11 +96,11 @@
       "sector": "housing",
       "id": "3pjg-ncn9",
       "source": "https://data.cityofnewyork.us/d/3pjg-ncn9",
-      "status": "sample",
+      "status": "error",
       "title": "DHS Homeless Shelter Census",
       "description": "This dataset includes the daily number of families and individuals residing in the Department of Homeless Services (DHS) shelter system and the daily number of families applying to the DHS shelter system.",
       "provider": "Department of Homeless Services (DHS)",
-      "rows_updated_at": 1796587214,
+      "rows_updated_at": 1796673642,
       "columns": [
         {
           "field": "date_of_census",
@@ -128,78 +128,7 @@
           "type": "number"
         }
       ],
-      "records": [
-        {
-          "date_of_census": "2026-12-05T00:00:00.000",
-          "total_individuals_in_shelter": "83087",
-          "total_single_adults_in_shelter": "27406",
-          "families_with_children_in_shelter": "16106",
-          "adult_families_in_shelter": "2328"
-        },
-        {
-          "date_of_census": "2026-12-04T00:00:00.000",
-          "total_individuals_in_shelter": "83033",
-          "total_single_adults_in_shelter": "27425",
-          "families_with_children_in_shelter": "16085",
-          "adult_families_in_shelter": "2328"
-        },
-        {
-          "date_of_census": "2026-12-03T00:00:00.000",
-          "total_individuals_in_shelter": "83073",
-          "total_single_adults_in_shelter": "27524",
-          "families_with_children_in_shelter": "16058",
-          "adult_families_in_shelter": "2328"
-        },
-        {
-          "date_of_census": "2026-12-02T00:00:00.000",
-          "total_individuals_in_shelter": "83132",
-          "total_single_adults_in_shelter": "27498",
-          "families_with_children_in_shelter": "16085",
-          "adult_families_in_shelter": "2321"
-        },
-        {
-          "date_of_census": "2026-12-01T00:00:00.000",
-          "total_individuals_in_shelter": "83065",
-          "total_single_adults_in_shelter": "27507",
-          "families_with_children_in_shelter": "16061",
-          "adult_families_in_shelter": "2316"
-        },
-        {
-          "date_of_census": "2026-11-30T00:00:00.000",
-          "total_individuals_in_shelter": "83203",
-          "total_single_adults_in_shelter": "27527",
-          "families_with_children_in_shelter": "16088",
-          "adult_families_in_shelter": "2326"
-        },
-        {
-          "date_of_census": "2026-11-29T00:00:00.000",
-          "total_individuals_in_shelter": "82997",
-          "total_single_adults_in_shelter": "27439",
-          "families_with_children_in_shelter": "16055",
-          "adult_families_in_shelter": "2322"
-        },
-        {
-          "date_of_census": "2026-11-28T00:00:00.000",
-          "total_individuals_in_shelter": "83076",
-          "total_single_adults_in_shelter": "27404",
-          "families_with_children_in_shelter": "16096",
-          "adult_families_in_shelter": "2327"
-        },
-        {
-          "date_of_census": "2026-11-27T00:00:00.000",
-          "total_individuals_in_shelter": "83026",
-          "total_single_adults_in_shelter": "27342",
-          "families_with_children_in_shelter": "16089",
-          "adult_families_in_shelter": "2336"
-        },
-        {
-          "date_of_census": "2026-11-26T00:00:00.000",
-          "total_individuals_in_shelter": "83049",
-          "total_single_adults_in_shelter": "27396",
-          "families_with_children_in_shelter": "16084",
-          "adult_families_in_shelter": "2329"
-        }
-      ]
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "sector": "housing_district",
@@ -901,7 +830,7 @@
       "title": "Health Facility General Information",
       "description": "This dataset contains the locations of Article 28, Article 36, Article 40, and Article 7 health care facilities and programs from the Health Facilities Information System (HFIS). Article 28 facilities are hospitals, nursing homes, diagnostic treatment centers and midwifery birth centers. Article 36 facilities are certified home health care agencies, licensed home care services agencies, and long term home health care programs. Article 40 facilities are hospices. Article 7 are licensed adult care facilities. \n\nThe dataset currently only contains the locations of hospitals and hospital extension clinics. The data for the remaining facility types will be added in the future.",
       "provider": "New York State Department of Health",
-      "rows_updated_at": 1795808099,
+      "rows_updated_at": 1796673926,
       "columns": [
         {
           "field": "fac_id",
@@ -49632,11 +49561,11 @@
           "fac_desc_short": "LHCSA",
           "description": "Licensed Home Care Services Agency",
           "fac_opn_dat": "2016-09-15T00:00:00.000",
-          "address1": "711 Avenue U",
-          "address2": "2nd Floor",
+          "address1": "1733 Sheepshead Bay Road",
+          "address2": "Suite 29",
           "city": "Brooklyn",
           "state": "New York",
-          "fac_zip": "11223",
+          "fac_zip": "11235",
           "fac_phone": "6462474816",
           "fac_fax": "6462474816",
           "cnty_cd": "7095",
@@ -49645,19 +49574,13 @@
           "region_office": "Metropolitan Area Regional Office - New York City",
           "opcert_num": "2115L001",
           "operator_name": "Nyc Pro Home Care, Inc.",
-          "operator_address1": "711 Avenue U",
-          "operator_address2": "2nd Floor",
+          "operator_address1": "1733 Sheepshead Bay Road",
+          "operator_address2": "Suite 29",
           "operator_city": "Brooklyn",
           "operator_state": "New York",
-          "operator_zip": "11223",
+          "operator_zip": "11235",
           "cooperator_state": "New York",
-          "ownership_type": "Business Corporation",
-          "latitude": "40.598073",
-          "longitude": "-73.963927",
-          "facility_location": {
-            "latitude": "40.598073",
-            "longitude": "-73.963927"
-          }
+          "ownership_type": "Business Corporation"
         },
         {
           "fac_id": "13322",
@@ -59509,10 +59432,10 @@
           "fac_desc_short": "EHP",
           "description": "Enriched Housing Program",
           "fac_opn_dat": "2012-12-01T00:00:00.000",
-          "address1": "3718-3726 Henry Hudson Parkway",
-          "city": "Riverdale",
+          "address1": "3718-3726 Henry Hudson Pkwy",
+          "city": "Bronx",
           "state": "New York",
-          "fac_zip": "10463",
+          "fac_zip": "10463-1502",
           "fac_phone": "7184322448",
           "fac_fax": "7184322447",
           "cnty_cd": "7094",
@@ -59527,13 +59450,7 @@
           "operator_state": "New York",
           "operator_zip": "40222-3301",
           "cooperator_state": "New York",
-          "ownership_type": "Business Corporation",
-          "latitude": "40.888157",
-          "longitude": "-73.910463",
-          "facility_location": {
-            "latitude": "40.888157",
-            "longitude": "-73.910463"
-          }
+          "ownership_type": "Business Corporation"
         },
         {
           "fac_id": "14622",
@@ -60101,10 +60018,10 @@
           "fac_desc_short": "EHP",
           "description": "Enriched Housing Program",
           "fac_opn_dat": "2012-12-01T00:00:00.000",
-          "address1": "5905 Strickland Avenue",
+          "address1": "5905 Strickland Ave",
           "city": "Brooklyn",
           "state": "New York",
-          "fac_zip": "11234",
+          "fac_zip": "11234-6425",
           "fac_phone": "7184442600",
           "fac_fax": "7184442167",
           "cnty_cd": "7095",
@@ -60113,18 +60030,13 @@
           "region_office": "Metropolitan Area Regional Office - New York City",
           "opcert_num": "331-S-011",
           "operator_name": "GWC-Mill Basin, Inc.",
-          "operator_address1": "7900 Westpark Drive, Suite T-900",
-          "operator_city": "Mclean, VA",
+          "operator_address1": "7900 Westpark Dr",
+          "operator_address2": "Ste T900",
+          "operator_city": "Mc Lean",
           "operator_state": "New York",
-          "operator_zip": "22102",
+          "operator_zip": "22102-4217",
           "cooperator_state": "New York",
-          "ownership_type": "Business Corporation",
-          "latitude": "40.607839",
-          "longitude": "-73.916469",
-          "facility_location": {
-            "latitude": "40.607839",
-            "longitude": "-73.916469"
-          }
+          "ownership_type": "Business Corporation"
         },
         {
           "fac_id": "14757",
@@ -60132,10 +60044,10 @@
           "fac_desc_short": "EHP",
           "description": "Enriched Housing Program",
           "fac_opn_dat": "2012-12-01T00:00:00.000",
-          "address1": "2211 Emmons Avenue",
+          "address1": "2211 Emmons Ave",
           "city": "Brooklyn",
           "state": "New York",
-          "fac_zip": "11235",
+          "fac_zip": "11235-2727",
           "fac_phone": "7186161850",
           "fac_fax": "7186161841",
           "cnty_cd": "7095",
@@ -60144,18 +60056,13 @@
           "region_office": "Metropolitan Area Regional Office - New York City",
           "opcert_num": "331-S-012",
           "operator_name": "GWC-Sheepshead Bay, Inc.",
-          "operator_address1": "700 West Park Drive, Suite T-900",
-          "operator_city": "McLean, VA",
+          "operator_address1": "7900 Westpark Dr",
+          "operator_address2": "Ste T900",
+          "operator_city": "Mc Lean",
           "operator_state": "New York",
-          "operator_zip": "22102",
+          "operator_zip": "22102-4217",
           "cooperator_state": "New York",
-          "ownership_type": "Business Corporation",
-          "latitude": "40.584142",
-          "longitude": "-73.9457",
-          "facility_location": {
-            "latitude": "40.584142",
-            "longitude": "-73.9457"
-          }
+          "ownership_type": "Business Corporation"
         },
         {
           "fac_id": "14758",
@@ -60194,10 +60101,10 @@
           "fac_desc_short": "EHP",
           "description": "Enriched Housing Program",
           "fac_opn_dat": "2020-12-03T00:00:00.000",
-          "address1": "21 Clark Street",
+          "address1": "21 Clark St",
           "city": "Brooklyn",
           "state": "New York",
-          "fac_zip": "11201",
+          "fac_zip": "11201-3648",
           "fac_phone": "3473434900",
           "web_site": "#http://brooklynheights.watermarkcommunities.com/#",
           "cnty_cd": "7095",
@@ -60206,18 +60113,12 @@
           "region_office": "Metropolitan Area Regional Office - New York City",
           "opcert_num": "331-S-016",
           "operator_name": "Brooklyn Operating Company, LLC",
-          "operator_address1": "2020 W. Rudasill Road",
+          "operator_address1": "2020 W Rudasill Rd",
           "operator_city": "Tucson",
           "operator_state": "New York",
-          "operator_zip": "85704",
+          "operator_zip": "85704-7800",
           "cooperator_state": "New York",
-          "ownership_type": "LLC",
-          "latitude": "40.698126",
-          "longitude": "-73.995162",
-          "facility_location": {
-            "latitude": "40.698126",
-            "longitude": "-73.995162"
-          }
+          "ownership_type": "LLC"
         },
         {
           "fac_id": "14850",
@@ -61598,10 +61499,10 @@
           "fac_desc_short": "EHP",
           "description": "Enriched Housing Program",
           "fac_opn_dat": "2012-12-01T00:00:00.000",
-          "address1": "801 Narrows Road",
+          "address1": "801 Narrows Rd N",
           "city": "Staten Island",
           "state": "New York",
-          "fac_zip": "10304",
+          "fac_zip": "10304-1500",
           "fac_phone": "7187278498",
           "fac_fax": "7187278542",
           "cnty_cd": "7097",
@@ -61610,18 +61511,13 @@
           "region_office": "Metropolitan Area Regional Office - New York City",
           "opcert_num": "610-S-003",
           "operator_name": "SZR New York LH, Inc.",
-          "operator_address1": "4701 Cox Road #301",
+          "operator_address1": "4701 Cox Rd",
+          "operator_address2": "Ste 301",
           "operator_city": "Glen Allen",
           "operator_state": "New York",
-          "operator_zip": "23060",
+          "operator_zip": "23060-6802",
           "cooperator_state": "New York",
-          "ownership_type": "Business Corporation",
-          "latitude": "40.610984",
-          "longitude": "-74.094865",
-          "facility_location": {
-            "latitude": "40.610984",
-            "longitude": "-74.094865"
-          }
+          "ownership_type": "Business Corporation"
         },
         {
           "fac_id": "15160",
