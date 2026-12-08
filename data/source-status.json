@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:31:53.841022+00:00",
+  "generated_at": "2026-12-08T13:28:51.904169+00:00",
   "sources": [
     {
       "id": "4kc9-zrs2",
@@ -23,9 +23,8 @@
     },
     {
       "id": "39g5-gbp3",
-      "status": "Unavailable",
-      "title": "Expense Budget Funding - All Source",
-      "error": "HTTP Error 503: Service Unavailable"
+      "status": "Sample received",
+      "title": "Expense Budget Funding - All Source"
     },
     {
       "id": "j57s-8rie",
