@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-08T13:28:51.904169+00:00",
+  "generated_at": "2026-12-09T13:49:26.401061+00:00",
   "sources": [
     {
       "id": "4kc9-zrs2",
-      "status": "Sample received",
-      "title": "Emergency Food Supply Gap"
+      "status": "Unavailable",
+      "title": "Emergency Food Supply Gap",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "id": "mpqk-skis",
-      "status": "Sample received",
-      "title": "Community Food Connection (Quarterly Report)"
+      "status": "Unavailable",
+      "title": "Community Food Connection (Quarterly Report)",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "3pjg-ncn9",
@@ -18,8 +20,9 @@
     },
     {
       "id": "veav-vj3r",
-      "status": "Sample received",
-      "title": "Individual Census by Borough, Community District, and Facility Type"
+      "status": "Unavailable",
+      "title": "Individual Census by Borough, Community District, and Facility Type",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "39g5-gbp3",
@@ -33,8 +36,9 @@
     },
     {
       "id": "i2i8-9vjc",
-      "status": "Sample received",
-      "title": "NYC School Locations"
+      "status": "Unavailable",
+      "title": "NYC School Locations",
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ]
 }
