@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-08T14:30:55.240273+00:00",
+  "retrieved_at": "2026-12-09T15:06:02.988783+00:00",
   "sources": [
     {
       "sector": "food_gap",
@@ -96,11 +96,11 @@
       "sector": "housing",
       "id": "3pjg-ncn9",
       "source": "https://data.cityofnewyork.us/d/3pjg-ncn9",
-      "status": "error",
+      "status": "sample",
       "title": "DHS Homeless Shelter Census",
       "description": "This dataset includes the daily number of families and individuals residing in the Department of Homeless Services (DHS) shelter system and the daily number of families applying to the DHS shelter system.",
       "provider": "Department of Homeless Services (DHS)",
-      "rows_updated_at": 1796673642,
+      "rows_updated_at": 1796760086,
       "columns": [
         {
           "field": "date_of_census",
@@ -128,7 +128,78 @@
           "type": "number"
         }
       ],
-      "error": "HTTP Error 503: Service Unavailable"
+      "records": [
+        {
+          "date_of_census": "2026-12-07T00:00:00.000",
+          "total_individuals_in_shelter": "83215",
+          "total_single_adults_in_shelter": "27629",
+          "families_with_children_in_shelter": "16089",
+          "adult_families_in_shelter": "2322"
+        },
+        {
+          "date_of_census": "2026-12-06T00:00:00.000",
+          "total_individuals_in_shelter": "83267",
+          "total_single_adults_in_shelter": "27569",
+          "families_with_children_in_shelter": "16125",
+          "adult_families_in_shelter": "2325"
+        },
+        {
+          "date_of_census": "2026-12-05T00:00:00.000",
+          "total_individuals_in_shelter": "83087",
+          "total_single_adults_in_shelter": "27406",
+          "families_with_children_in_shelter": "16106",
+          "adult_families_in_shelter": "2328"
+        },
+        {
+          "date_of_census": "2026-12-04T00:00:00.000",
+          "total_individuals_in_shelter": "83033",
+          "total_single_adults_in_shelter": "27425",
+          "families_with_children_in_shelter": "16085",
+          "adult_families_in_shelter": "2328"
+        },
+        {
+          "date_of_census": "2026-12-03T00:00:00.000",
+          "total_individuals_in_shelter": "83073",
+          "total_single_adults_in_shelter": "27524",
+          "families_with_children_in_shelter": "16058",
+          "adult_families_in_shelter": "2328"
+        },
+        {
+          "date_of_census": "2026-12-02T00:00:00.000",
+          "total_individuals_in_shelter": "83132",
+          "total_single_adults_in_shelter": "27498",
+          "families_with_children_in_shelter": "16085",
+          "adult_families_in_shelter": "2321"
+        },
+        {
+          "date_of_census": "2026-12-01T00:00:00.000",
+          "total_individuals_in_shelter": "83065",
+          "total_single_adults_in_shelter": "27507",
+          "families_with_children_in_shelter": "16061",
+          "adult_families_in_shelter": "2316"
+        },
+        {
+          "date_of_census": "2026-11-30T00:00:00.000",
+          "total_individuals_in_shelter": "83203",
+          "total_single_adults_in_shelter": "27527",
+          "families_with_children_in_shelter": "16088",
+          "adult_families_in_shelter": "2326"
+        },
+        {
+          "date_of_census": "2026-11-29T00:00:00.000",
+          "total_individuals_in_shelter": "82997",
+          "total_single_adults_in_shelter": "27439",
+          "families_with_children_in_shelter": "16055",
+          "adult_families_in_shelter": "2322"
+        },
+        {
+          "date_of_census": "2026-11-28T00:00:00.000",
+          "total_individuals_in_shelter": "83076",
+          "total_single_adults_in_shelter": "27404",
+          "families_with_children_in_shelter": "16096",
+          "adult_families_in_shelter": "2327"
+        }
+      ]
     },
     {
       "sector": "housing_district",
@@ -701,7 +772,7 @@
       "sector": "budget_actuals",
       "id": "nrik-v7ws",
       "source": "https://data.cityofnewyork.us/d/nrik-v7ws",
-      "status": "sample",
+      "status": "error",
       "title": "Expense Actuals By Funding Source",
       "description": "Funding of actual spending that appears in the Mayor's Message Agency Financial tables. Dollars are in Thousands. This dataset is updated annually.",
       "provider": "Mayor's Office of Management and Budget (OMB)",
@@ -738,89 +809,7 @@
           "type": "number"
         }
       ],
-      "records": [
-        {
-          "pub_dt": "20240424",
-          "fisc_yr": "2023",
-          "agy_cd": "035",
-          "agy_nm": "Research Libraries",
-          "fnding": "C",
-          "amt": "32989"
-        },
-        {
-          "pub_dt": "20240424",
-          "fisc_yr": "2023",
-          "agy_cd": "035",
-          "agy_nm": "Research Libraries",
-          "fnding": "OC",
-          "amt": "0"
-        },
-        {
-          "pub_dt": "20240424",
-          "fisc_yr": "2023",
-          "agy_cd": "035",
-          "agy_nm": "Research Libraries",
-          "fnding": "S",
-          "amt": "0"
-        },
-        {
-          "pub_dt": "20240424",
-          "fisc_yr": "2023",
-          "agy_cd": "035",
-          "agy_nm": "Research Libraries",
-          "fnding": "F",
-          "amt": "0"
-        },
-        {
-          "pub_dt": "20240424",
-          "fisc_yr": "2023",
-          "agy_cd": "035",
-          "agy_nm": "Research Libraries",
-          "fnding": "CD",
-          "amt": "0"
-        },
-        {
-          "pub_dt": "20240424",
-          "fisc_yr": "2023",
-          "agy_cd": "035",
-          "agy_nm": "Research Libraries",
-          "fnding": "IFA",
-          "amt": "0"
-        },
-        {
-          "pub_dt": "20240424",
-          "fisc_yr": "2023",
-          "agy_cd": "035",
-          "agy_nm": "Research Libraries",
-          "fnding": "IC",
-          "amt": "0"
-        },
-        {
-          "pub_dt": "20240424",
-          "fisc_yr": "2023",
-          "agy_cd": "037",
-          "agy_nm": "New York Public Library",
-          "fnding": "C",
-          "amt": "171044"
-        },
-        {
-          "pub_dt": "20240424",
-          "fisc_yr": "2023",
-          "agy_cd": "037",
-          "agy_nm": "New York Public Library",
-          "fnding": "OC",
-          "amt": "198"
-        },
-        {
-          "pub_dt": "20240424",
-          "fisc_yr": "2023",
-          "agy_cd": "037",
-          "agy_nm": "New York Public Library",
-          "fnding": "S",
-          "amt": "0"
-        }
-      ],
-      "scope_note": "Amounts in thousands of US dollars; actual spending, not allocations."
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "sector": "health_candidate",
