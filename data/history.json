@@ -163,5 +163,20 @@
     "retrieved_at": "2026-12-09T14:33:05.511881+00:00",
     "status": "error",
     "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "retrieved_at": "2026-12-10T14:41:02.676653+00:00",
+    "status": "ok",
+    "reference_period": "2026-12-08T00:00:00.000",
+    "records": [
+      {
+        "date_of_census": "2026-12-08T00:00:00.000",
+        "total_individuals_in_shelter": "83056",
+        "total_single_adults_in_shelter": "27595",
+        "families_with_children_in_shelter": "16050",
+        "adult_families_in_shelter": "2312"
+      }
+    ],
+    "source": "https://data.cityofnewyork.us/d/3pjg-ncn9"
   }
 ]
