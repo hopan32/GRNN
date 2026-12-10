@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-09T13:49:26.401061+00:00",
+  "generated_at": "2026-12-10T13:57:26.962670+00:00",
   "sources": [
     {
       "id": "4kc9-zrs2",
-      "status": "Unavailable",
-      "title": "Emergency Food Supply Gap",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "Sample received",
+      "title": "Emergency Food Supply Gap"
     },
     {
       "id": "mpqk-skis",
-      "status": "Unavailable",
-      "title": "Community Food Connection (Quarterly Report)",
-      "error": "HTTP Error 503: Service Unavailable"
+      "status": "Sample received",
+      "title": "Community Food Connection (Quarterly Report)"
     },
     {
       "id": "3pjg-ncn9",
@@ -20,14 +18,14 @@
     },
     {
       "id": "veav-vj3r",
-      "status": "Unavailable",
-      "title": "Individual Census by Borough, Community District, and Facility Type",
-      "error": "HTTP Error 503: Service Unavailable"
+      "status": "Sample received",
+      "title": "Individual Census by Borough, Community District, and Facility Type"
     },
     {
       "id": "39g5-gbp3",
-      "status": "Sample received",
-      "title": "Expense Budget Funding - All Source"
+      "status": "Unavailable",
+      "title": "Expense Budget Funding - All Source",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "id": "j57s-8rie",
@@ -36,9 +34,8 @@
     },
     {
       "id": "i2i8-9vjc",
-      "status": "Unavailable",
-      "title": "NYC School Locations",
-      "error": "HTTP Error 503: Service Unavailable"
+      "status": "Sample received",
+      "title": "NYC School Locations"
     }
   ]
 }
