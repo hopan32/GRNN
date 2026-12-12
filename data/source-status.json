@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:49:35.154465+00:00",
+  "generated_at": "2026-12-12T13:27:51.760132+00:00",
   "sources": [
     {
       "id": "4kc9-zrs2",
@@ -23,8 +23,9 @@
     },
     {
       "id": "39g5-gbp3",
-      "status": "Sample received",
-      "title": "Expense Budget Funding - All Source"
+      "status": "Unavailable",
+      "title": null,
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "id": "j57s-8rie",
