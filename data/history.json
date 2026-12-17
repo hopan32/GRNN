@@ -268,5 +268,20 @@
       }
     ],
     "source": "https://data.cityofnewyork.us/d/3pjg-ncn9"
+  },
+  {
+    "retrieved_at": "2026-12-17T13:41:38.592957+00:00",
+    "status": "ok",
+    "reference_period": "2026-12-15T00:00:00.000",
+    "records": [
+      {
+        "date_of_census": "2026-12-15T00:00:00.000",
+        "total_individuals_in_shelter": "82750",
+        "total_single_adults_in_shelter": "27557",
+        "families_with_children_in_shelter": "15960",
+        "adult_families_in_shelter": "2331"
+      }
+    ],
+    "source": "https://data.cityofnewyork.us/d/3pjg-ncn9"
   }
 ]
