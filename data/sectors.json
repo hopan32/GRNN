@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-27T13:55:14.199432+00:00",
+  "retrieved_at": "2026-12-28T14:20:05.532994+00:00",
   "sources": [
     {
       "sector": "food_gap",
@@ -2332,7 +2332,7 @@
       "title": "DHS Homeless Shelter Census",
       "description": "This dataset includes the daily number of families and individuals residing in the Department of Homeless Services (DHS) shelter system and the daily number of families applying to the DHS shelter system.",
       "provider": "Department of Homeless Services (DHS)",
-      "rows_updated_at": 1798315209,
+      "rows_updated_at": 1798401610,
       "columns": [
         {
           "field": "date_of_census",
@@ -2361,6 +2361,13 @@
         }
       ],
       "records": [
+        {
+          "date_of_census": "2026-12-26T00:00:00.000",
+          "total_individuals_in_shelter": "81687",
+          "total_single_adults_in_shelter": "27290",
+          "families_with_children_in_shelter": "15760",
+          "adult_families_in_shelter": "2287"
+        },
         {
           "date_of_census": "2026-12-25T00:00:00.000",
           "total_individuals_in_shelter": "81703",
@@ -2423,13 +2430,6 @@
           "total_single_adults_in_shelter": "27510",
           "families_with_children_in_shelter": "15924",
           "adult_families_in_shelter": "2306"
-        },
-        {
-          "date_of_census": "2026-12-16T00:00:00.000",
-          "total_individuals_in_shelter": "82694",
-          "total_single_adults_in_shelter": "27600",
-          "families_with_children_in_shelter": "15938",
-          "adult_families_in_shelter": "2312"
         }
       ]
     },
@@ -3528,7 +3528,7 @@
       "sector": "budget_actuals",
       "id": "nrik-v7ws",
       "source": "https://data.cityofnewyork.us/d/nrik-v7ws",
-      "status": "error",
+      "status": "sample",
       "title": "Expense Actuals By Funding Source",
       "description": "Funding of actual spending that appears in the Mayor's Message Agency Financial tables. Dollars are in Thousands. This dataset is updated annually.",
       "provider": "Mayor's Office of Management and Budget (OMB)",
@@ -3565,7 +3565,89 @@
           "type": "number"
         }
       ],
-      "error": "The read operation timed out"
+      "records": [
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "C",
+          "amt": "32989"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "OC",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "S",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "F",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "CD",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "IFA",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "035",
+          "agy_nm": "Research Libraries",
+          "fnding": "IC",
+          "amt": "0"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "037",
+          "agy_nm": "New York Public Library",
+          "fnding": "C",
+          "amt": "171044"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "037",
+          "agy_nm": "New York Public Library",
+          "fnding": "OC",
+          "amt": "198"
+        },
+        {
+          "pub_dt": "20240424",
+          "fisc_yr": "2023",
+          "agy_cd": "037",
+          "agy_nm": "New York Public Library",
+          "fnding": "S",
+          "amt": "0"
+        }
+      ],
+      "scope_note": "Amounts in thousands of US dollars; actual spending, not allocations."
     },
     {
       "sector": "health_candidate",
